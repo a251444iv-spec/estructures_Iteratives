@@ -8,6 +8,7 @@ package exercici1;
  */
 
 public class Program {
+
 /**
  * Adds two integer numbers.
  * @return Donats dos nombres enters n 1 i n 2 amb n 1 < n 2, 
@@ -26,5 +27,3 @@ public static void main(String[] args) {
 	p.writeAscNumbers(1,10);
 }
 }
-
-

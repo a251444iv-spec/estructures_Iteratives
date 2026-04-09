@@ -1,4 +1,4 @@
-package exercici4;
+package exercici5;
 /*
  * Program.java			3.5 2/11/2025
  * 
@@ -6,11 +6,13 @@ package exercici4;
  * Plantilla per la classes Program
  *  
  */
+
 public class Program {
 /**
  * @return Donats dos nombres enters positius n 1 i n 2 amb n 1 < n 2
  * @return escriu els caràcters Unicode de dins de l'interval [n 1 , n 2 ] en ordre creixent.
  */ 
+
 public void writeUnicode(int n1, int n2) {
 	int i;
 	for (i = n1; i <= n2; i++) {

@@ -1,4 +1,4 @@
-package exercici5;
+package exercici4;
 /*
  * Program.java			3.4 29/10/2025
  * 
@@ -25,3 +25,4 @@ public static void main(String[] args) {
 	p.writeASCII(1,157);
 }
 }
+

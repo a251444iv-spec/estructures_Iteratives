@@ -1,4 +1,5 @@
 package exercici2;
+
 /*
  * Program.java			3.2.2 29/10/2025
  * 
@@ -6,12 +7,15 @@ package exercici2;
  * Plantilla per la classes Program
  *  
  */
+
 public class Program {
+
 /**
  * Adds two integer numbers.
  * @return Donats dos nombre enters n 1 i n 2 amb n 1 < n 2 
  * @return escriu tots els nombres enters dins l’interval [n 1 , n 12 ] en ordre decreixent.
  */ 
+
 public void writeDescNumbers(int n1, int n2) {
 	int i;
 	for (i = n1; i >= n2; i--){
@@ -24,3 +28,5 @@ public static void main(String[] args) {
 	p.writeDescNumbers(12,1);
 }
 }
+
+
