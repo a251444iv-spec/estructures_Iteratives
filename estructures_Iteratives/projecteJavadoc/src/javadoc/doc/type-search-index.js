@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"javadoc","l":"Program"},{"p":"javadoc","l":"ProgramTUI"}];updateSearchResults();
