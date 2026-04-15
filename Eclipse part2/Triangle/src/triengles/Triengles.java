@@ -92,11 +92,6 @@ public class Triengles {
  }
  /**
   * Returns the perimeter of a triangle.
-  *
-  * @param a the length of a segment.
-  * @param b the length of a segment.
-  * @param c the length of a segment.
-  * @return the perimeter of the triangle, or -1 if it is not a triangle
   */
  public double perimeter(double a, double b, double c) {
      if (!isTriangle(a, b, c)) {
